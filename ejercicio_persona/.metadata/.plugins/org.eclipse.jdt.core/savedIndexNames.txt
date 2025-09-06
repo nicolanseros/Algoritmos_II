@@ -1,0 +1,4 @@
+INDEX VERSION 1.134+/home/nicolas/archivos_ayed/ejercicio_persona/.metadata/.plugins/org.eclipse.jdt.core
+900586112.index
+3715115724.index
+1865797976.index

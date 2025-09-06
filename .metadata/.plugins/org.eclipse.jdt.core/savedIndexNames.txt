@@ -1,0 +1,7 @@
+INDEX VERSION 1.134+/home/nicolas/archivos_ayed/.metadata/.plugins/org.eclipse.jdt.core
+3460454113.index
+3108333175.index
+541865933.index
+2424671073.index
+1865797976.index
+900586112.index

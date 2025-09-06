@@ -1,0 +1,11 @@
+package ejercicio_persona;
+
+public class Main {
+
+	public static void main(String[] args) {
+		Persona hombre = new Persona();
+		hombre.MostrarDatos();
+
+	}
+
+}

@@ -1,0 +1,20 @@
+package ejercicio_integrador_objetos;
+
+public class Alumno {
+	private String nombre_completo;
+	private int legajo;
+	private Nota notas;
+	public Alumno(String nombre,int legajo,int nota_parcial, int nota_tp) {
+		this.nombre_completo = nombre;
+		this.legajo = legajo;
+		this.notas = new Nota(nota_parcial, nota_tp);
+		
+	public  void MostrarDatos() {
+		System.out.println("Nombre: " + nombre_completo);
+		System.out.println
+	}
+		
+		
+	}
+
+}

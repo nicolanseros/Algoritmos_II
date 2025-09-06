@@ -1,0 +1,7 @@
+package ejercicio_integrador_objetos;
+
+public class Notas {
+       int nota_parcial;
+       int nota_tp;
+       
+}

@@ -1,0 +1,19 @@
+package Ejercicio_1;
+import java.util.Scanner;
+public class Main {
+
+	public static void main(String[] args) {
+		Scanner entrada = new Scanner(System.in);
+		Integer nota_alumno;
+		System.out.print("Escriba la nota que se sacó");
+        nota_alumno = entrada.nextInt();
+        Nota alumno = new Nota(nota_alumno);
+        System.out.println("\nUsted se sacó la siguiente nota: " + alumno.obtenerValor());
+        if (alumno.aprobado()) {
+        	System.out.println("El alumno aprobó");
+        } else {
+        	System.out.println("El alumno desaprobó");
+        }
+	}
+
+}

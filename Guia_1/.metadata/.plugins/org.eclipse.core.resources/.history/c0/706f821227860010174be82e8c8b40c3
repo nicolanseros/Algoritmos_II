@@ -1,0 +1,10 @@
+package Ejercicio_1;
+include 
+public class Main {
+
+	public static void main(String[] args) {
+		
+
+	}
+
+}
